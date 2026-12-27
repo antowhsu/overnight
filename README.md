@@ -22,4 +22,5 @@ Turns your Mac's screens off at night while the Mac keeps working.
 - Some monitors, TVs, docks and adapters don't accept commands. Those get a black screen but keep a faint glow.
 - If a monitor stays off, its power button brings it back.
 - If anything else is stuck, choose **Restore Everything** in Settings.
-- Once a day, Overnight asks GitHub whether there is a new version. You can switch that off in Settings. It sends nothing else anywhere.
+- Once a day, Overnight asks GitHub whether there is a new version. You can switch that off in Settings.
+- It contacts nothing else, unless you add an iPhone in Settings. The two then talk through a relay that can't read their messages and keeps none. The iPhone app isn't available for download yet.
